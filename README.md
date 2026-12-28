@@ -1,0 +1,2 @@
+# Funnel-Type-Dry-Waste-Separator-metal-glass-and-plastic-
+A low-cost prototype that sorts dry-waste items into metal, glass and plastic. An ultrasonic sensor detects an item entering the funnel. Sensors in the funnel outlet identify the material. A second servo turns an octagonal disc to the correct compartment, then a servo opens the lower front door and the item slides down a fixed ramp into it.
